@@ -879,7 +879,7 @@ main() {
     msg_start 'Creating new release candidate'
     merge_fromto "${BCHD}" "${BCHS}"
     changelog_head "${VERD}-rc.1"
-    changelog_foot "${VERD}-rc.1" "${VERP}"
+    changelog_foot "${VERD}-rc.1" "${VERP}" "${BCHS}"
     git_add .
     git_commit -am 'Update changelog'
     msg_done
@@ -897,7 +897,7 @@ main() {
     merge_fromto "${BCHD}" "${BCHS}"
     local nthrc=$(( $(grep -c "^## \[${VERS//./\.}-rc\." "${CHANGELOG}") + 1 ))
     changelog_head "${VERS}-rc.${nthrc}"
-    changelog_foot "${VERS}-rc.${nthrc}" "${VERP}"
+    changelog_foot "${VERS}-rc.${nthrc}" "${VERP}" "${BCHS}"
     echo "${VERS}" > "${VERSION}"
     git_add .
     git_commit -am 'Update changelog and restore version'

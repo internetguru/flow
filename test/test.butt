@@ -641,6 +641,22 @@ start "create rc2"
 end
 #######################################
 : $((i++))
+start "release candidate links compare the last release with staging"
+  take "${i}"
+  { git init -q --bare ../"${i}"-origin.git \
+    && flow --init --yes \
+    && git remote add origin https://github.com/acme/repo.git \
+    && git config remote.origin.pushurl ../"${i}"-origin.git \
+    && flow -y dev
+  } >/dev/null 2>&1
+  debug "flow -y dev"
+  assert_equal "${status}" 0
+  assert_contains "$(git show staging:CHANGELOG.md)" "[0.1.0-rc.2]: https://github.com/acme/repo/compare/v0.0.0...staging"
+  assert_contains "$(git show staging:CHANGELOG.md)" "[0.1.0-rc.1]: https://github.com/acme/repo/compare/v0.0.0...staging"
+  assert_contains "$(git show dev:CHANGELOG.md)" "[0.1.0-rc.2]: https://github.com/acme/repo/compare/v0.0.0...staging"
+end
+#######################################
+: $((i++))
 start "release rc2"
   take "${i}"
   { flow --init --yes \

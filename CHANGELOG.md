@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- A release candidate's changelog link compares the last release with `staging`, instead of pointing to the last release's tag.
+
 ## [3.3.1] - 2026-11-26
 
 ### Fixed
