@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [4.0.0] - 2026-12-19
+
+_Stable release based on [4.0.0-rc.1]._
+
 ## [4.0.0-rc.1] - 2026-11-23
 
 ### Added
@@ -318,6 +322,7 @@ _Stable release based on [3.0.0-rc.2]._
 
 ## [1.0.0] - 2016-12-22
 
+[4.0.0]: https://github.com/internetguru/flow/compare/v3.3.2...v4.0.0
 [4.0.0-rc.1]: https://github.com/internetguru/flow/releases/tag/v3.3.0
 [3.3.2]: https://github.com/internetguru/flow/compare/v3.3.1...v3.3.2
 [3.3.1]: https://github.com/internetguru/flow/compare/v3.3.0...v3.3.1
