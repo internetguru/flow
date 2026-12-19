@@ -25,6 +25,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - A hotfix that stays open while another hotfix or staging is released is still released as a patch version, not merged into dev as a feature.
 - Releasing a hotfix merges the production branch into it first, so parallel hotfixes no longer conflict in VERSION and CHANGELOG.md.
 
+## [3.3.2] - 2026-12-19
+
+### Fixed
+
+- A release candidate's changelog link compares the last release with `staging`, instead of pointing to the last release's tag.
+
 ## [3.3.1] - 2026-11-26
 
 ### Fixed
@@ -313,6 +319,7 @@ _Stable release based on [3.0.0-rc.2]._
 ## [1.0.0] - 2016-12-22
 
 [4.0.0-rc.1]: https://github.com/internetguru/flow/releases/tag/v3.3.0
+[3.3.2]: https://github.com/internetguru/flow/compare/v3.3.1...v3.3.2
 [3.3.1]: https://github.com/internetguru/flow/compare/v3.3.0...v3.3.1
 [3.3.0]: https://github.com/internetguru/flow/compare/v3.2.9...v3.3.0
 [3.3.0-rc.1]: https://github.com/internetguru/flow/releases/tag/v3.2.9
